@@ -1,4 +1,5 @@
  live link - https://kumawatvikash3121-del.github.io/Linux-Assignments/
+netlify live link - https://c-programmingbyvikash.netlify.app/
 # Linux Shell Scripting Assignment
 
 An interactive, responsive web page for presenting Linux shell scripting
