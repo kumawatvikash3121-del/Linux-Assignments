@@ -1,4 +1,4 @@
-# live link -
+ live link - https://kumawatvikash3121-del.github.io/Linux-Assignments/
 # Linux Shell Scripting Assignment
 
 An interactive, responsive web page for presenting Linux shell scripting
